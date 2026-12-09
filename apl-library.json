@@ -1,20 +1,20 @@
 {
-  "name": "retinaface_py",
-  "package": "retinaface-py",
-  "version": "1.0.0",
-  "title": "مكتبة retinaface_py — مكتبة retinaface للغة APL للغة APL",
-  "description": "مكتبة retinaface للغة APL. كلمات عربية للغة APL تلف حزمة retinaface.",
-  "entry": "retinaface_py_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "retinaface-py"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "retinaface_py"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-retinaface_py"
+ "name": "retinaface_py",
+ "package": "retinaface-py",
+ "version": "1.0.0",
+ "title": "مكتبة retinaface_py للغة APL",
+ "description": "مكتبة retinaface للغة APL. كلمات عربية للغة APL تلف حزمة retinaface.",
+ "entry": "retinaface_py_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "retinaface-py"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "retinaface_py"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-retinaface_py"
 }
